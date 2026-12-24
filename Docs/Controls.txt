@@ -1,0 +1,53 @@
+VESPER WILDS 0.3
+Field notes for Windows and Quest Link
+
+Extract this entire archive and start Vesper.exe to play on a monitor.
+For PC VR, start Quest Link with an active OpenXR runtime, then run Quest Link.cmd.
+
+                                  Desktop                   Quest Touch
+Look at an animal                 Mouse                     Head
+Take its form                     Left click or E           Right trigger
+Walk or swim at the surface       W A S D                   Left stick
+Toggle run or boost               Tap Shift                 Tap A
+Turn on foot                      Mouse                     Right stick left or right
+Jump as a human on land           Space                     Right grip
+Go to the falls lookout           Tab then Shift            X then A
+Dig or surface as a rabbit        Space                     Right grip
+Start a human dive                Space in deep water       Right grip in deep water
+Become human or resurface         Q or right click          B
+Toggle gentle pace                G                         Left trigger
+Field guide and map               Tab or H                  X
+Return to the meadow              R                         Y
+
+Bird, fish and human diving controls
+
+Pull up to climb                  S                         Left stick back
+Pitch down to dive                W                         Left stick forward
+Bank and turn                     A / D                     Left stick left / right
+Cruise                            Space                     Right stick forward
+Brake to a stop                   Ctrl                      Right stick back
+
+Steering starts forward travel. Centre the stick to hold your bank and
+continue turning. Roll the other way until the indicator reads LEVEL.
+Full lateral input takes two seconds to turn upside down, four to roll 360.
+Brake to hover. In a human dive you can rise to the surface by pulling
+back, or press B or Q for a controlled ascent. Swim toward land to walk.
+Gentle pace removes the banking and running effects from your view.
+
+Open the guide and choose the falls lookout. Once there, tap run again,
+move forward between the rocks and press jump just before the edge.
+Use the button and keep your feet on the floor. You can release the stick
+in midair. The splash takes you underwater. Press B or Q to resurface.
+
+On desktop Esc releases the pointer. Click to recapture it or press Esc again to exit.
+
+Look for the lion and rabbit in the starting meadow. Take the eagle's form
+and climb to see the waterfall from above. The middle of the waterfall
+hides an entrance to Veil Grotto. The amber mountain cave lies to the west.
+
+To find the reef, go right from the meadow. Swim as a human and dive
+or choose a blue reef tang. Swim away from the falls toward the sea.
+Dive about 8 to 10 metres at Sea Arch and look for the luminous Moonray.
+
+The field guide remembers which of the 11 forms you have tried.
+Gentle pace slows flight, diving and ground travel in every form.
