@@ -113,3 +113,5 @@ The build script accepts `Windows`, `Quest` and `Both`. The survey runs the real
 The package script creates [the Unity source ZIP](Builds/Vesper-Unity.zip) and the Windows ZIP. Run it after the editor finishes building and exits. The standalone Quest APK and both videos are separate files.
 
 See [art, audio, fonts and image generation prompts](CREDITS.md).
+
+<a href="https://youtu.be/L_yNsP_uYvQ?si=uPbO8bIMN3g8xx8i">See the video</a>
